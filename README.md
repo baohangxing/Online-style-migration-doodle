@@ -1,3 +1,5 @@
+
+
 # Online style migration doodle 在线风格迁移的涂鸦应用
 
 ## Describe
@@ -46,7 +48,7 @@ Pillow>=5.1.0
 
 run flask server
 ```shell
-run hello.py
+python hello.py
 ```
 
 ## Features
